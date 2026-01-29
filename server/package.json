@@ -1,0 +1,16 @@
+{
+  "name": "sns-order-server",
+  "version": "1.0.0",
+  "description": "Backend for SNS Order Notifications",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-sns": "^3.450.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2"
+  }
+}
